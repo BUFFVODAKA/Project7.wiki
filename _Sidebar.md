@@ -4,7 +4,7 @@
 
 **Gamplay**
 
-* [How 2 play]()
+* [How 2 play](https://github.com/BUFFVODAKA/Project7/wiki/Gameplay#how-2-play)
 
 **Members**
 
