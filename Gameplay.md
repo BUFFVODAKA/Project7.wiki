@@ -15,5 +15,18 @@
 ![image](https://user-images.githubusercontent.com/110962980/192516303-d17f0873-7c52-40aa-ba81-9b578d6de7c1.png)
 
 โดยทุกด่านจะมีitemให้เราเก็บแล้วเมื่อกดFที่เส้นชัยก็จะปลดล็อคด่านถัดไปแต่ถ้ายังเก็บitemไม่ครบก็ไม่สามารถผ่านด่านนั้นได้
+![image](https://user-images.githubusercontent.com/110962980/192530187-62b0d542-46d6-456c-affd-7838fc0c143a.png)
+
+เมื่อถึงเส้นชัยตัวละครเราจะพูดว่าให้กด F 
+
+![image](https://user-images.githubusercontent.com/110962980/192529887-68cc34a9-45d7-4d73-9ffe-f6dbefc76da9.png)
+
+เมื่อกด F แล้วแต่ยังเก็บitemไม่ครบก็จะบอกให้เราไปเก็บให้ครบ
+
+![image](https://user-images.githubusercontent.com/110962980/192529894-5367bd83-6ce0-43c2-86d4-0de5d5377e12.png)
+
+
+
+
 
 
