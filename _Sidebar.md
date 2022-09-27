@@ -12,10 +12,10 @@
 
 # **Members**
 
-* [Project manager]()
+* [Project manager](https://github.com/BUFFVODAKA/Project7/wiki/Members)
 
-* [Programmer]()
+* [Programmer](https://github.com/BUFFVODAKA/Project7/wiki/Members)
 
-* [Designer]()
+* [Designer](https://github.com/BUFFVODAKA/Project7/wiki/Members)
 
-* [Tester]()
+* [Tester](https://github.com/BUFFVODAKA/Project7/wiki/Members)
