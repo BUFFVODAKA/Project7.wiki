@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home]()
+* [Home](https://github.com/BUFFVODAKA/Project7/wiki#welcome-to-the-project-kept-wiki)
 
 **Gamplay**
 
