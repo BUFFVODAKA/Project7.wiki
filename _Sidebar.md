@@ -1,4 +1,4 @@
-**Wiki**
+# **Wiki**
 
 * [Home](https://github.com/BUFFVODAKA/Project7/wiki#welcome-to-the-project-kept-wiki)
 
@@ -6,11 +6,11 @@
 
 * [Game Link](https://github.com/BUFFVODAKA/Project7/wiki#kept-game-link)
 
-**Gamplay**
+# **Gamplay**
 
 * [How 2 play](https://github.com/BUFFVODAKA/Project7/wiki/Gameplay#how-2-play)
 
-**Members**
+# **Members**
 
 * [Project manager]()
 
