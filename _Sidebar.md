@@ -4,4 +4,4 @@
 
 **Gamplay**
 
-* [How to play]()
+* [How 2 play]()
