@@ -8,3 +8,4 @@
 - You have 3 lives in each level.
 - You have to collect all item in each level to unlock next level.
 - [Special Move!] Slide across some chair or table is allow in some map.
+
