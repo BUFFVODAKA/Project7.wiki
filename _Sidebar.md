@@ -4,7 +4,7 @@
 
 * [Concept](https://github.com/BUFFVODAKA/Project7/wiki/#game-concept)
 
-* [Game Link]()
+* [Game Link](https://github.com/BUFFVODAKA/Project7/wiki#kept-game-link)
 
 **Gamplay**
 
