@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/BUFFVODAKA/Project7/wiki#welcome-to-the-project-kept-wiki)
 
-* [Concept]()
+* [Concept](https://github.com/BUFFVODAKA/Project7/wiki/#game-concept)
 
 * [Game Link]()
 
