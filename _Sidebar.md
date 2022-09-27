@@ -6,6 +6,8 @@
 
 * [Game Link](https://github.com/BUFFVODAKA/Project7/wiki#kept-game-link)
 
+* [Play now](https://scratch.mit.edu/projects/734722046)
+
 # **Gamplay**
 
 * [How 2 play](https://github.com/BUFFVODAKA/Project7/wiki/Gameplay#how-2-play)
