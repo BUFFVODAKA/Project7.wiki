@@ -11,5 +11,5 @@
 
 ## KEPT!! Demo
 ----------------
-* [Play Demo](https://scratch.mit.edu/projects/734722046/)
+* [Play Game](https://scratch.mit.edu/projects/734722046/)
 
