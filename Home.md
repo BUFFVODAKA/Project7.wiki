@@ -12,6 +12,3 @@
 
 * [Play Game](https://scratch.mit.edu/projects/734722046/)
 
-***
-keep play
-
